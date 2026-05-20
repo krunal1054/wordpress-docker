@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/OpenSans-Normal",
+        "bold": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/OpenSans-Bold",
+        "italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/OpenSans-Italic",
+        "bold_italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/Segoe-Normal",
+        "bold": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/Segoe-Bold",
+        "italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/Segoe-Italic",
+        "bold_italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/RobotoSlab-Normal",
+        "bold": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/RobotoSlab-Bold",
+        "italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/currencies",
+        "bold": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/currencies",
+        "italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/currencies",
+        "bold_italic": "D:\/xampp_server\/htdocs\/E commerce\/wordpress\/wp-content\/uploads\/wpo_wcpdf_0e29672c666f540ff8f5a2da1e07f2d8\/fonts\/currencies"
+    }
+}
